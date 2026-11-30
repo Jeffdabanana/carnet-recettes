@@ -1,1 +1,1 @@
-Carnet de recettes
+# Carnet de recettes de la classe
